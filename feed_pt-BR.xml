@@ -5,10 +5,17 @@
     <description><![CDATA[Feed combinado das minhas publicações online. Tradução automática — por favor, perdoem qualquer falha na tradução.]]></description>
     <link>https://victor.villas</link>
     <generator>translate-feed.py</generator>
-    <lastBuildDate>Wed, 02 Dec 2026 09:07:14 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 14:07:21 GMT</lastBuildDate>
     <copyright><![CDATA[Victor Villas © 2026]]></copyright>
     <language>pt-BR</language>
     <atom:link href="https://victor.villas/feed_pt-BR.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title><![CDATA[Comentário]]></title>
+      <description><![CDATA[<p><i>[tradução automática do inglês]</i></p><p>Acabei de descobrir que a polenta é um prato italiano. Comi isso a vida inteira pensando que era uma invenção brasileira. Bem, não estou desapontado porque pelo menos isso significa que será mais fácil encontrar por lá. # Mônaco # TravelBlog</p><img alt="Picture of a plate with bread, salad, meat and polenta" src="https://files.mastodon.social/media_attachments/files/117/710/900/050/820/096/original/bff346b61000893d.jpeg"/>]]></description>
+      <link>https://mastodon.social/@villasbc/117710896170428091</link>
+      <guid isPermaLink="true">https://mastodon.social/@villasbc/117710896170428091</guid>
+      <pubDate>Tue, 01 Dec 2026 11:48:55 GMT</pubDate>
+    </item>
     <item>
       <title><![CDATA[Comentário]]></title>
       <description><![CDATA[<p><i>[tradução automática do inglês]</i></p><p>Viagem a Mônaco um pouco inesperada, postarei com #Mônaco e #TravelBlog para que outros possam facilmente ignorar Começando aqui com um dos cenários mais pitorescos para café da manhã e o café é... bom demais para ser descrito, mas não em termos lisonjeiros. Café especial ainda não é mainstream o suficiente?</p><img alt="Capuccino and pastries with a view of the sea in the background" src="https://files.mastodon.social/media_attachments/files/117/710/039/106/534/580/original/e87a9f5f55746925.jpeg"/>]]></description>
@@ -211,20 +218,6 @@
       <link>https://mastodon.social/@villasbc/117499877391658383</link>
       <guid isPermaLink="true">https://mastodon.social/@villasbc/117499877391658383</guid>
       <pubDate>Sun, 25 Oct 2026 05:24:03 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Comentário]]></title>
-      <description><![CDATA[<p><i>[tradução automática do inglês]</i></p><p>Se as pessoas se mobilizarem atrás do NDP como estão se mobilizando contra o bolsofascismo no Brasil, o Canadá poderia facilmente vencer seus lunáticos locais. Estou realmente impressionado com a rapidez com que a esquerda brasileira acelerou e aprendeu a operar nos tempos modernos desde que Bolsonaro venceu pela primeira vez. Ainda uma corrida apertada, mas dissolveu grandemente o argumento de que "a esquerda está fora de sintonia com o povo"; agora é uma batalha entre informação e desinformação online.</p>]]></description>
-      <link>https://mastodon.social/@villasbc/117497263051291676</link>
-      <guid isPermaLink="true">https://mastodon.social/@villasbc/117497263051291676</guid>
-      <pubDate>Sat, 24 Oct 2026 18:19:12 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Comentário]]></title>
-      <description><![CDATA[<p><i>[tradução automática do inglês]</i></p><p>A euforia do resultado das eleições municipais de Vancouver não durou muito. Agora, o receio de um duplo revés está presente; as eleições na Colúmbia Britânica e no Brasil estão a dar maus sinais. E o que mais nos afeta não são as terríveis consequências destas decisões, mas o facto de mais de metade de nós votar pela mudança, mesmo que a mudança signifique pessoas diabólicas no poder.</p>]]></description>
-      <link>https://mastodon.social/@villasbc/117491159764691484</link>
-      <guid isPermaLink="true">https://mastodon.social/@villasbc/117491159764691484</guid>
-      <pubDate>Fri, 23 Oct 2026 16:27:03 GMT</pubDate>
     </item>
     <item>
       <title><![CDATA[Terminei de ler]]></title>
