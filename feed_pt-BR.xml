@@ -5,10 +5,17 @@
     <description><![CDATA[Feed combinado das minhas publicações online. Tradução automática — por favor, perdoem qualquer falha na tradução.]]></description>
     <link>https://victor.villas</link>
     <generator>translate-feed.py</generator>
-    <lastBuildDate>Wed, 02 Dec 2026 14:07:21 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 23:07:53 GMT</lastBuildDate>
     <copyright><![CDATA[Victor Villas © 2026]]></copyright>
     <language>pt-BR</language>
     <atom:link href="https://victor.villas/feed_pt-BR.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title><![CDATA[Comentário]]></title>
+      <description><![CDATA[<p><i>[tradução automática do inglês]</i></p><p>De volta às notícias sobre café, acabei de tomar um café decente e surpreendente de uma cápsula Nespresso, aparentemente outro novo padrão de cápsula… a série “profissional” Finezzo. Não é excelente, mas acho que poderia me enganar em uma degustação às cegas como se fosse artesanal. Parabéns Nespresso, vocês removeram o profissional do caminho com a sua série profissional. # Mônaco # TravelBlog</p>]]></description>
+      <link>https://mastodon.social/@villasbc/117711344801409910</link>
+      <guid isPermaLink="true">https://mastodon.social/@villasbc/117711344801409910</guid>
+      <pubDate>Tue, 01 Dec 2026 13:43:00 GMT</pubDate>
+    </item>
     <item>
       <title><![CDATA[Comentário]]></title>
       <description><![CDATA[<p><i>[tradução automática do inglês]</i></p><p>Acabei de descobrir que a polenta é um prato italiano. Comi isso a vida inteira pensando que era uma invenção brasileira. Bem, não estou desapontado porque pelo menos isso significa que será mais fácil encontrar por lá. # Mônaco # TravelBlog</p><img alt="Picture of a plate with bread, salad, meat and polenta" src="https://files.mastodon.social/media_attachments/files/117/710/900/050/820/096/original/bff346b61000893d.jpeg"/>]]></description>

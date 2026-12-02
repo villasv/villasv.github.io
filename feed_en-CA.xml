@@ -5,10 +5,17 @@
     <description><![CDATA[Combined feed of my online posts. Machine translated — please forgive any translation errors.]]></description>
     <link>https://victor.villas</link>
     <generator>translate-feed.py</generator>
-    <lastBuildDate>Wed, 02 Dec 2026 14:07:21 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 23:07:53 GMT</lastBuildDate>
     <copyright><![CDATA[Victor Villas © 2026]]></copyright>
     <language>en-CA</language>
     <atom:link href="https://victor.villas/feed_en-CA.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title><![CDATA[Comment]]></title>
+      <description><![CDATA[<p>Back to # coffee news, just had a surprisingly decent coffee from a Nespresso pod, apparently yet another new pod standard… the “professional” series Finezzo. Not superb, but I think it could fool me in a blind tasting as handmade. So congrats Nespresso you successfully removed the professional out of the way with your professional series. # Monaco # TravelBlog</p>]]></description>
+      <link>https://mastodon.social/@villasbc/117711344801409910</link>
+      <guid isPermaLink="true">https://mastodon.social/@villasbc/117711344801409910</guid>
+      <pubDate>Tue, 01 Dec 2026 13:43:00 GMT</pubDate>
+    </item>
     <item>
       <title><![CDATA[Comment]]></title>
       <description><![CDATA[<p>Just learned that polenta is an Italian dish. Ate this thing my whole life thinking it was a Brazilian invention. Well, not disappointed because at least it means it will be easier to find out there. # Monaco # TravelBlog</p><img alt="Picture of a plate with bread, salad, meat and polenta" src="https://files.mastodon.social/media_attachments/files/117/710/900/050/820/096/original/bff346b61000893d.jpeg"/>]]></description>
