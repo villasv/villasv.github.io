@@ -5,10 +5,17 @@
     <description><![CDATA[Combined feed of my online posts. Machine translated — please forgive any translation errors.]]></description>
     <link>https://victor.villas</link>
     <generator>translate-feed.py</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 23:04:49 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 09:07:14 GMT</lastBuildDate>
     <copyright><![CDATA[Victor Villas © 2026]]></copyright>
     <language>en-CA</language>
     <atom:link href="https://victor.villas/feed_en-CA.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title><![CDATA[Comment]]></title>
+      <description><![CDATA[<p>Monaco trip a bit out of the blue, will post under # Monaco and # TravelBlog so others can easily mute Starting out here having one of the most scenic breakfast settings ever, and the coffee is… to write home about but not in flattering terms. Specialty coffee not mainstream enough still?</p><img alt="Capuccino and pastries with a view of the sea in the background" src="https://files.mastodon.social/media_attachments/files/117/710/039/106/534/580/original/e87a9f5f55746925.jpeg"/>]]></description>
+      <link>https://mastodon.social/@villasbc/117710039170127454</link>
+      <guid isPermaLink="true">https://mastodon.social/@villasbc/117710039170127454</guid>
+      <pubDate>Tue, 01 Dec 2026 08:10:58 GMT</pubDate>
+    </item>
     <item>
       <title><![CDATA[Wants to watch]]></title>
       <description><![CDATA[<p><a href="https://neodb.social/~neodb~/movie/08gGzvYB50nvniHYhGSkKw" rel="nofollow">7 Beats Per Minute</a></p>]]></description>
