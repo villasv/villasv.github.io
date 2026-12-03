@@ -4,9 +4,16 @@
         <description><![CDATA[The combined feed of my online stuff.]]></description>
         <link>https://victor.villas</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 02 Dec 2026 23:06:16 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 03 Dec 2026 09:05:13 GMT</lastBuildDate>
         <atom:link href="https://victor.villas/feed.xml" rel="self" type="application/rss+xml"/>
         <copyright><![CDATA[Victor Villas © 2026]]></copyright>
+        <item>
+            <title><![CDATA[Comment]]></title>
+            <description><![CDATA[<p>The seagulls don’t care about social status; not even Mote Carlo’s gulls were etiquette trained out of their pastry desires.</p><p><a href="https://mastodon.social/tags/Monaco" class="mention hashtag" rel="tag">#<span>Monaco</span></a> <a href="https://mastodon.social/tags/TravelBlog" class="mention hashtag" rel="tag">#<span>TravelBlog</span></a></p><p><img src="https://files.mastodon.social/media_attachments/files/117/721/369/989/667/846/original/08ece24294062942.jpeg" alt="Two women having breakfast in a balcony, with a seagull flying closely"></p>]]></description>
+            <link>https://mastodon.social/@villasbc/117721367102350815</link>
+            <guid isPermaLink="true">https://mastodon.social/@villasbc/117721367102350815</guid>
+            <pubDate>Thu, 03 Dec 2026 08:11:48 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Comment]]></title>
             <description><![CDATA[<p>And it’s not like Monaco is an European bastion of car light design by any means. It is very car brained, with a strong car culture. One of its most obvious symptoms is wasting its waterfront with car lanes while pedestrians are crammed into tiny sidewalks.</p><p>(Another tell is the car collections, museums, sculptures etc)</p><p><a href="https://mastodon.social/tags/Monaco" class="mention hashtag" rel="tag">#<span>Monaco</span></a> <a href="https://mastodon.social/tags/TravelBlog" class="mention hashtag" rel="tag">#<span>TravelBlog</span></a></p><p><img src="https://files.mastodon.social/media_attachments/files/117/716/708/992/399/408/original/c007db5e3f508aa7.jpeg" alt=""></p><p><img src="https://files.mastodon.social/media_attachments/files/117/716/740/650/924/440/original/9a1d235177311241.jpeg" alt=""></p>]]></description>
@@ -230,13 +237,6 @@
             <link>https://mastodon.social/@villasbc/117503043182500109</link>
             <guid isPermaLink="true">https://mastodon.social/@villasbc/117503043182500109</guid>
             <pubDate>Sun, 25 Oct 2026 18:49:10 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Comment]]></title>
-            <description><![CDATA[<p>This is messed up, and nearly incomprehensible to me. People really took this snap election to heart and decided that flipping Eby off was worth the risk of being governed by a disorganized circus of bigots.</p>]]></description>
-            <link>https://mastodon.social/@villasbc/117499877391658383</link>
-            <guid isPermaLink="true">https://mastodon.social/@villasbc/117499877391658383</guid>
-            <pubDate>Sun, 25 Oct 2026 05:24:03 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Finished reading]]></title>
