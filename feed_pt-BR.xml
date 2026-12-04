@@ -5,10 +5,17 @@
     <description><![CDATA[Feed combinado das minhas publicações online. Tradução automática — por favor, perdoem qualquer falha na tradução.]]></description>
     <link>https://victor.villas</link>
     <generator>translate-feed.py</generator>
-    <lastBuildDate>Fri, 04 Dec 2026 09:07:18 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:05:07 GMT</lastBuildDate>
     <copyright><![CDATA[Victor Villas © 2026]]></copyright>
     <language>pt-BR</language>
     <atom:link href="https://victor.villas/feed_pt-BR.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title><![CDATA[Comentário]]></title>
+      <description><![CDATA[<p><i>[tradução automática do inglês]</i></p><p>As gaivotas não se importam com status social; nem mesmo as gaivotas de Mônaco foram treinadas para deixar seus desejos de doces de lado. # Monaco # TravelBlog</p><img alt="Two women having breakfast in a balcony, with a seagull flying closely" src="https://files.mastodon.social/media_attachments/files/117/721/369/989/667/846/original/08ece24294062942.jpeg"/>]]></description>
+      <link>https://mastodon.social/@villasbc/117721367102350815</link>
+      <guid isPermaLink="true">https://mastodon.social/@villasbc/117721367102350815</guid>
+      <pubDate>Thu, 03 Dec 2026 08:11:48 GMT</pubDate>
+    </item>
     <item>
       <title><![CDATA[Comentário]]></title>
       <description><![CDATA[<p><i>[tradução automática do inglês]</i></p><p>E não é como se Mônaco fosse um bastião europeu de design de carros leves. É muito voltado para carros, com uma forte cultura automobilística. Um dos seus sintomas mais óbvios é desperdiçar sua orla com pistas de carros enquanto os pedestres são amontoados em calçadas minúsculas. (Outro sintoma são as coleções de carros, museus, esculturas etc.) # Mônaco # TravelBlog</p><img alt="" src="https://files.mastodon.social/media_attachments/files/117/716/708/992/399/408/original/c007db5e3f508aa7.jpeg"/><img alt="" src="https://files.mastodon.social/media_attachments/files/117/716/740/650/924/440/original/9a1d235177311241.jpeg"/>]]></description>
