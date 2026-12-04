@@ -5,10 +5,17 @@
     <description><![CDATA[Combined feed of my online posts. Machine translated — please forgive any translation errors.]]></description>
     <link>https://victor.villas</link>
     <generator>translate-feed.py</generator>
-    <lastBuildDate>Fri, 04 Dec 2026 14:05:07 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 23:05:46 GMT</lastBuildDate>
     <copyright><![CDATA[Victor Villas © 2026]]></copyright>
     <language>en-CA</language>
     <atom:link href="https://victor.villas/feed_en-CA.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title><![CDATA[Comment]]></title>
+      <description><![CDATA[<p>Possibly one of the prettiest bus routes in the world? Monaco to Nice for just 2,20 EUR # Monaco # TravelBlog</p>]]></description>
+      <link>https://mastodon.social/@villasbc/117722124207213860</link>
+      <guid isPermaLink="true">https://mastodon.social/@villasbc/117722124207213860</guid>
+      <pubDate>Thu, 03 Dec 2026 11:24:21 GMT</pubDate>
+    </item>
     <item>
       <title><![CDATA[Comment]]></title>
       <description><![CDATA[<p>The seagulls don’t care about social status; not even Mote Carlo’s gulls were etiquette trained out of their pastry desires. # Monaco # TravelBlog</p><img alt="Two women having breakfast in a balcony, with a seagull flying closely" src="https://files.mastodon.social/media_attachments/files/117/721/369/989/667/846/original/08ece24294062942.jpeg"/>]]></description>
@@ -225,6 +232,13 @@
       <link>https://mastodon.social/@villasbc/117504507455451173</link>
       <guid isPermaLink="true">https://mastodon.social/@villasbc/117504507455451173</guid>
       <pubDate>Mon, 26 Oct 2026 01:01:33 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[Comment]]></title>
+      <description><![CDATA[<p>On my way to vote Lula. By end of day I’ll know if it’s all going to shit or if we can have nice things once in a while</p>]]></description>
+      <link>https://mastodon.social/@villasbc/117503048499523670</link>
+      <guid isPermaLink="true">https://mastodon.social/@villasbc/117503048499523670</guid>
+      <pubDate>Sun, 25 Oct 2026 18:50:31 GMT</pubDate>
     </item>
     <item>
       <title><![CDATA[Finished reading]]></title>
