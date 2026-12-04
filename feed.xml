@@ -4,9 +4,23 @@
         <description><![CDATA[The combined feed of my online stuff.]]></description>
         <link>https://victor.villas</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 03 Dec 2026 09:05:13 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 09:05:02 GMT</lastBuildDate>
         <atom:link href="https://victor.villas/feed.xml" rel="self" type="application/rss+xml"/>
         <copyright><![CDATA[Victor Villas © 2026]]></copyright>
+        <item>
+            <title><![CDATA[Comment]]></title>
+            <description><![CDATA[<p>Possibly one of the prettiest bus routes in the world? Monaco to Nice for just 2,20 EUR</p><p><a href="https://mastodon.social/tags/Monaco" class="mention hashtag" rel="tag">#<span>Monaco</span></a> <a href="https://mastodon.social/tags/TravelBlog" class="mention hashtag" rel="tag">#<span>TravelBlog</span></a></p>]]></description>
+            <link>https://mastodon.social/@villasbc/117722124207213860</link>
+            <guid isPermaLink="true">https://mastodon.social/@villasbc/117722124207213860</guid>
+            <pubDate>Thu, 03 Dec 2026 11:24:21 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Comment]]></title>
+            <description><![CDATA[<p>Possibly one of the prettiest bus routes in the world? Monaco to Nice for just 2,20 EUR</p>]]></description>
+            <link>https://mastodon.social/@villasbc/117722121084084570</link>
+            <guid isPermaLink="true">https://mastodon.social/@villasbc/117722121084084570</guid>
+            <pubDate>Thu, 03 Dec 2026 11:23:33 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Comment]]></title>
             <description><![CDATA[<p>The seagulls don’t care about social status; not even Mote Carlo’s gulls were etiquette trained out of their pastry desires.</p><p><a href="https://mastodon.social/tags/Monaco" class="mention hashtag" rel="tag">#<span>Monaco</span></a> <a href="https://mastodon.social/tags/TravelBlog" class="mention hashtag" rel="tag">#<span>TravelBlog</span></a></p><p><img src="https://files.mastodon.social/media_attachments/files/117/721/369/989/667/846/original/08ece24294062942.jpeg" alt="Two women having breakfast in a balcony, with a seagull flying closely"></p>]]></description>
@@ -223,20 +237,6 @@
             <link>https://mastodon.social/@villasbc/117504507455451173</link>
             <guid isPermaLink="true">https://mastodon.social/@villasbc/117504507455451173</guid>
             <pubDate>Mon, 26 Oct 2026 01:01:33 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Comment]]></title>
-            <description><![CDATA[<p>On my way to vote Lula.</p><p>By end of day I’ll know if it’s all going to shit or if we can have nice things once in a while</p>]]></description>
-            <link>https://mastodon.social/@villasbc/117503048499523670</link>
-            <guid isPermaLink="true">https://mastodon.social/@villasbc/117503048499523670</guid>
-            <pubDate>Sun, 25 Oct 2026 18:50:31 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Comment]]></title>
-            <description><![CDATA[<p>Christine Boyle re-elected, but to do what.</p><p>To watch supportive housing policies get demolished from up close I suppose. However angry and despondent I’m right now, I can only imagine what’s it like for those who were already feeling the compromises from the NDP slipping rightward. All those compromises to avoid what is now unavoidable.</p>]]></description>
-            <link>https://mastodon.social/@villasbc/117503043182500109</link>
-            <guid isPermaLink="true">https://mastodon.social/@villasbc/117503043182500109</guid>
-            <pubDate>Sun, 25 Oct 2026 18:49:10 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Finished reading]]></title>
