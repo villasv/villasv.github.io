@@ -5,10 +5,17 @@
     <description><![CDATA[Feed combinado das minhas publicações online. Tradução automática — por favor, perdoem qualquer falha na tradução.]]></description>
     <link>https://victor.villas</link>
     <generator>translate-feed.py</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 14:05:52 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 09:05:59 GMT</lastBuildDate>
     <copyright><![CDATA[Victor Villas © 2026]]></copyright>
     <language>pt-BR</language>
     <atom:link href="https://victor.villas/feed_pt-BR.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title><![CDATA[Terminei de assistir]]></title>
+      <description><![CDATA[<p><i>[tradução automática do inglês]</i></p><p><a href="https://neodb.social/~neodb~/movie/2Xz3wkhowqvIK5yEvY9hsE" rel="nofollow">It: Chapter Two, 4 out of 10</a><br>Desnecessariamente alongado. Muitos flashbacks, muitas repetições das características de cada personagem, muitos monólogos e pequenos discursos e palestras motivacionais. Tão piegas e banais que muitas vezes chegava a ser irritante.</p>]]></description>
+      <link>https://neodb.social/@villasv/posts/652550391851625288/</link>
+      <guid isPermaLink="true">https://neodb.social/@villasv/posts/652550391851625288/</guid>
+      <pubDate>Sun, 06 Dec 2026 23:42:17 GMT</pubDate>
+    </item>
     <item>
       <title><![CDATA[Comentário]]></title>
       <description><![CDATA[<p><i>[tradução automática do inglês]</i></p><p>RE: https://mastodon.social/@tabmcleo/1177 29756638168106 Ótimo, bebê. Arranje isso, faça o que precisa ser feito.</p>]]></description>
@@ -281,13 +288,6 @@
       <link>https://neodb.social/@villasv/posts/607475740165131904/</link>
       <guid isPermaLink="true">https://neodb.social/@villasv/posts/607475740165131904/</guid>
       <pubDate>Tue, 04 Aug 2026 14:31:42 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Terminei de assistir]]></title>
-      <description><![CDATA[<p><i>[tradução automática do inglês]</i></p><p><a href="https://neodb.social/~neodb~/movie/5Sd0Dw4oPFeRC5uF64tqQ4" rel="nofollow">The Odyssey, 8 out of 10</a><br>Paisagens e exposições lindas, interpretações bem executadas dos desafios, como o redemoinho e a mudança de forma dos animais. Eu me senti um pouco distraído com muito foco nos pretendentes de Penélope e muita conversa com deuses, mas no geral o filme incorpora aspectos-chave da tragédia. Os momentos finais do filme foram os mais fracos para mim. Um homem contra todos foi um pouco exagerado, a luta geral me lembra vilões de 007 que vêm para o herói quase um por um, mas oh não, ele está realmente cercado, mas então aha, e bum, vitória. Seu comentário sobre o fim da Idade do Bronze também é um pouco constrangedor.</p>]]></description>
-      <link>https://neodb.social/@villasv/posts/606625505528480968/</link>
-      <guid isPermaLink="true">https://neodb.social/@villasv/posts/606625505528480968/</guid>
-      <pubDate>Sun, 02 Aug 2026 06:13:10 GMT</pubDate>
     </item>
     <item>
       <title><![CDATA[Atualização de Página]]></title>

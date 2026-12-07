@@ -1759,6 +1759,39 @@
     "complete": [
       {
         "shelf_type": "complete",
+        "post_id": "652550391851625288",
+        "created_time": "2026-12-06T23:42:17.101Z",
+        "rating_grade": 4,
+        "comment_text": "Unnecessarily drawn out. Too many flashbacks, too many repeats of each character traits, too many monologues and little speeches and pep talks. So cheesy and corny it got annoying often.",
+        "item": {
+          "id": "https://neodb.social/movie/2Xz3wkhowqvIK5yEvY9hsE",
+          "title": "It: Chapter Two",
+          "localized_title": [
+            {
+              "lang": "en",
+              "text": "It: Chapter Two"
+            },
+            {
+              "lang": "en",
+              "text": "It 2"
+            },
+            {
+              "lang": "pt",
+              "text": "It – Chapter Two"
+            },
+            {
+              "lang": "pt",
+              "text": "It: Capítulo 2"
+            },
+            {
+              "lang": "en",
+              "text": "It Chapter Two"
+            }
+          ]
+        }
+      },
+      {
+        "shelf_type": "complete",
         "post_id": "650144592662502368",
         "created_time": "2026-11-30T08:22:29.883Z",
         "rating_grade": 8,
