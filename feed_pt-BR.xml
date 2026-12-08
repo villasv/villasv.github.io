@@ -5,10 +5,17 @@
     <description><![CDATA[Feed combinado das minhas publicações online. Tradução automática — por favor, perdoem qualquer falha na tradução.]]></description>
     <link>https://victor.villas</link>
     <generator>translate-feed.py</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 09:05:59 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 09:06:24 GMT</lastBuildDate>
     <copyright><![CDATA[Victor Villas © 2026]]></copyright>
     <language>pt-BR</language>
     <atom:link href="https://victor.villas/feed_pt-BR.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title><![CDATA[Comentário]]></title>
+      <description><![CDATA[<p><i>[tradução automática do inglês]</i></p><p>Deixei # Mônaco para uma rápida parada em # Nice e depois em # Amsterdã. Gente, a Holanda é realmente tudo o que os urbanistas que tomaram a pílula laranja falam. É simplesmente legal. Eu vi algumas motocicletas quase derrubando ciclistas, mas uma quantidade surpreendente de idiotas ao volante entrando em conflito com os pedestres. Os caras serão idiotas, mas pelo menos lá o potencial de matar alguém é significativamente reduzido. # TravelBlog</p>]]></description>
+      <link>https://mastodon.social/@villasbc/117748665132130807</link>
+      <guid isPermaLink="true">https://mastodon.social/@villasbc/117748665132130807</guid>
+      <pubDate>Tue, 08 Dec 2026 03:54:03 GMT</pubDate>
+    </item>
     <item>
       <title><![CDATA[Terminei de assistir]]></title>
       <description><![CDATA[<p><i>[tradução automática do inglês]</i></p><p><a href="https://neodb.social/~neodb~/movie/2Xz3wkhowqvIK5yEvY9hsE" rel="nofollow">It: Chapter Two, 4 out of 10</a><br>Desnecessariamente alongado. Muitos flashbacks, muitas repetições das características de cada personagem, muitos monólogos e pequenos discursos e palestras motivacionais. Tão piegas e banais que muitas vezes chegava a ser irritante.</p>]]></description>
@@ -239,13 +246,6 @@
       <link>https://mastodon.social/@villasbc/117505560492616450</link>
       <guid isPermaLink="true">https://mastodon.social/@villasbc/117505560492616450</guid>
       <pubDate>Mon, 26 Oct 2026 05:29:21 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Comentário]]></title>
-      <description><![CDATA[<p><i>[tradução automática do inglês]</i></p><p>RE: https://mastodon.social/@villasbc/117497263051291676 <br>De fato, a democracia venceu mais uma vez no Brasil. A primeira vez que o vencedor da primeira volta foi ultrapassado na votação final. Tome nota, NDP, Verdes, COPE, OneCity. É assim que você se organiza, leva as pessoas às ruas, engaja-as online, vota em massa e vence.</p>]]></description>
-      <link>https://mastodon.social/@villasbc/117504507455451173</link>
-      <guid isPermaLink="true">https://mastodon.social/@villasbc/117504507455451173</guid>
-      <pubDate>Mon, 26 Oct 2026 01:01:33 GMT</pubDate>
     </item>
     <item>
       <title><![CDATA[Terminei de ler]]></title>
