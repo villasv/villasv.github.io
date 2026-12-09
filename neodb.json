@@ -1409,6 +1409,10 @@
           "title": "One Battle After Another",
           "localized_title": [
             {
+              "lang": "pt",
+              "text": "Batalha Atrás de Batalha"
+            },
+            {
               "lang": "en",
               "text": "One Battle After Another"
             }
@@ -1490,7 +1494,7 @@
           "localized_title": [
             {
               "lang": "pt",
-              "text": "A Real Pain"
+              "text": "A Verdadeira Dor"
             },
             {
               "lang": "en",
@@ -2231,12 +2235,12 @@
           "title": "The Martian",
           "localized_title": [
             {
-              "lang": "en",
-              "text": "The Martian"
-            },
-            {
               "lang": "pt",
               "text": "Perdido em Marte"
+            },
+            {
+              "lang": "en",
+              "text": "The Martian"
             }
           ]
         }
