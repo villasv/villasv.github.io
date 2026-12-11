@@ -4,9 +4,16 @@
         <description><![CDATA[The combined feed of my online stuff.]]></description>
         <link>https://victor.villas</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 09 Dec 2026 23:04:49 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 09:04:45 GMT</lastBuildDate>
         <atom:link href="https://victor.villas/feed.xml" rel="self" type="application/rss+xml"/>
         <copyright><![CDATA[Victor Villas © 2026]]></copyright>
+        <item>
+            <title><![CDATA[Comment]]></title>
+            <description><![CDATA[<p>2026 Recaps</p><p>Transit is one of the few recaps that I care about (the other one being Strava)</p><p>I don’t remember how I did in 2025 but this year I’ve definitely used Transit a bit more on the R5</p><p><img src="https://files.mastodon.social/media_attachments/files/117/762/559/565/246/237/original/39cc352709e0219f.png" alt=""></p><p><img src="https://files.mastodon.social/media_attachments/files/117/762/575/691/387/318/original/37c2ca5338775e0e.jpeg" alt=""></p>]]></description>
+            <link>https://mastodon.social/@villasbc/117762559634560613</link>
+            <guid isPermaLink="true">https://mastodon.social/@villasbc/117762559634560613</guid>
+            <pubDate>Thu, 10 Dec 2026 14:47:36 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Comment]]></title>
             <description><![CDATA[<p>Left <a href="https://mastodon.social/tags/Monaco" class="mention hashtag" rel="tag">#<span>Monaco</span></a> to a quick stop at <a href="https://mastodon.social/tags/Nice" class="mention hashtag" rel="tag">#<span>Nice</span></a> and then <a href="https://mastodon.social/tags/Amsterdam" class="mention hashtag" rel="tag">#<span>Amsterdam</span></a>.</p><p>Folks, the Netherlands is really all that the orange-pilled urbanists keep saying. It’s just dope.</p><p>I did see a few motorcycles nearly take down cyclists though, and a surprising amount of car dickheads conflicting with pedestrians.</p><p>Dudes will be dicks, but at least there the potential to kill someone is significantly reduced.</p><p><a href="https://mastodon.social/tags/TravelBlog" class="mention hashtag" rel="tag">#<span>TravelBlog</span></a></p>]]></description>
@@ -237,13 +244,6 @@
             <link>https://neodb.social/@villasv/posts/637595327466798120/</link>
             <guid isPermaLink="true">https://neodb.social/@villasv/posts/637595327466798120/</guid>
             <pubDate>Mon, 26 Oct 2026 17:16:11 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Comment]]></title>
-            <description><![CDATA[<p>Meanwhile in BC</p><p><a href="https://www.thebeaverton.com/2026/10/bc-nobly-sacrifices-good-governance-to-teach-one-man-about-hubris/?" target="_blank" rel="nofollow noopener" translate="no"><span class="invisible">https://www.</span><span class="ellipsis">thebeaverton.com/2026/10/bc-no</span><span class="invisible">bly-sacrifices-good-governance-to-teach-one-man-about-hubris/?</span></a></p>]]></description>
-            <link>https://mastodon.social/@villasbc/117505560492616450</link>
-            <guid isPermaLink="true">https://mastodon.social/@villasbc/117505560492616450</guid>
-            <pubDate>Mon, 26 Oct 2026 05:29:21 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Finished reading]]></title>
