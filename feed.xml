@@ -4,9 +4,16 @@
         <description><![CDATA[The combined feed of my online stuff.]]></description>
         <link>https://victor.villas</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 11 Dec 2026 09:04:45 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 14:04:56 GMT</lastBuildDate>
         <atom:link href="https://victor.villas/feed.xml" rel="self" type="application/rss+xml"/>
         <copyright><![CDATA[Victor Villas © 2026]]></copyright>
+        <item>
+            <title><![CDATA[Comment]]></title>
+            <description><![CDATA[<p>I wasn’t able to break into the 1,000 km of ride range, more or less kept the same level as last year with around 850km. Adding up walks and runs gets me up there but counting walks is kind of unfair.</p><p><img src="https://files.mastodon.social/media_attachments/files/117/770/014/928/542/358/original/9ff5d0235a0b7f55.jpeg" alt=""></p>]]></description>
+            <link>https://mastodon.social/@villasbc/117770015015487292</link>
+            <guid isPermaLink="true">https://mastodon.social/@villasbc/117770015015487292</guid>
+            <pubDate>Fri, 11 Dec 2026 22:23:37 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Comment]]></title>
             <description><![CDATA[<p>2026 Recaps</p><p>Transit is one of the few recaps that I care about (the other one being Strava)</p><p>I don’t remember how I did in 2025 but this year I’ve definitely used Transit a bit more on the R5</p><p><img src="https://files.mastodon.social/media_attachments/files/117/762/559/565/246/237/original/39cc352709e0219f.png" alt=""></p><p><img src="https://files.mastodon.social/media_attachments/files/117/762/575/691/387/318/original/37c2ca5338775e0e.jpeg" alt=""></p>]]></description>
@@ -230,13 +237,6 @@
             <link>https://mastodon.social/@villasbc/117532852213536842</link>
             <guid isPermaLink="true">https://mastodon.social/@villasbc/117532852213536842</guid>
             <pubDate>Sat, 31 Oct 2026 01:09:59 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Comment]]></title>
-            <description><![CDATA[<p>Back to wordle. Reminds me of simpler times, and it just so happened that The Vancity Lookout sends their own</p><p>Try this wordle: <a href="https://mywordle.strivemath.com/?word=odrfp&amp;utm_source=www.vancitylookout.com&amp;utm_medium=newsletter&amp;utm_campaign=new-mount-pleasant-coworking-space&amp;_bhlid=8544fbfa75d4d8f36b40c9a39742fd4ca6ed4a7e" target="_blank" rel="nofollow noopener" translate="no"><span class="invisible">https://</span><span class="ellipsis">mywordle.strivemath.com/?word=</span><span class="invisible">odrfp&amp;utm_source=www.vancitylookout.com&amp;utm_medium=newsletter&amp;utm_campaign=new-mount-pleasant-coworking-space&amp;_bhlid=8544fbfa75d4d8f36b40c9a39742fd4ca6ed4a7e</span></a></p><p>⬜⬜🟩🟨⬜<br />🟩⬜🟩🟨🟩<br />🟩🟩🟩⬜🟩<br />🟩🟩🟩🟩🟩</p>]]></description>
-            <link>https://mastodon.social/@villasbc/117525006152719598</link>
-            <guid isPermaLink="true">https://mastodon.social/@villasbc/117525006152719598</guid>
-            <pubDate>Thu, 29 Oct 2026 15:54:38 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Finished watching]]></title>

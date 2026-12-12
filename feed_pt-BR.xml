@@ -5,10 +5,17 @@
     <description><![CDATA[Feed combinado das minhas publicações online. Tradução automática — por favor, perdoem qualquer falha na tradução.]]></description>
     <link>https://victor.villas</link>
     <generator>translate-feed.py</generator>
-    <lastBuildDate>Fri, 11 Dec 2026 09:05:55 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 14:06:14 GMT</lastBuildDate>
     <copyright><![CDATA[Victor Villas © 2026]]></copyright>
     <language>pt-BR</language>
     <atom:link href="https://victor.villas/feed_pt-BR.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title><![CDATA[Comentário]]></title>
+      <description><![CDATA[<p><i>[tradução automática do inglês]</i></p><p>Não consegui ultrapassar os 1000 km de autonomia, mais ou menos manteve o mesmo nível do ano passado com cerca de 850 km. Se contar as caminhadas e corridas, consigo chegar lá, mas contar as caminhadas é um bocado injusto.</p><img alt="" src="https://files.mastodon.social/media_attachments/files/117/770/014/928/542/358/original/9ff5d0235a0b7f55.jpeg"/>]]></description>
+      <link>https://mastodon.social/@villasbc/117770015015487292</link>
+      <guid isPermaLink="true">https://mastodon.social/@villasbc/117770015015487292</guid>
+      <pubDate>Fri, 11 Dec 2026 22:23:37 GMT</pubDate>
+    </item>
     <item>
       <title><![CDATA[Comentário]]></title>
       <description><![CDATA[<p><i>[tradução automática do inglês]</i></p><p>2026 Recaps Transit é um dos poucos recaps que me interessam (o outro é o Strava). Não me lembro como fui em 2025, mas neste ano eu definitivamente usei o Transit um pouco mais no R5</p><img alt="" src="https://files.mastodon.social/media_attachments/files/117/762/559/565/246/237/original/39cc352709e0219f.png"/><img alt="" src="https://files.mastodon.social/media_attachments/files/117/762/575/691/387/318/original/37c2ca5338775e0e.jpeg"/>]]></description>
@@ -232,13 +239,6 @@
       <link>https://mastodon.social/@villasbc/117532852213536842</link>
       <guid isPermaLink="true">https://mastodon.social/@villasbc/117532852213536842</guid>
       <pubDate>Sat, 31 Oct 2026 01:09:59 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Comentário]]></title>
-      <description><![CDATA[<p><i>[tradução automática do inglês]</i></p><p>Voltei ao wordle. Isso me lembra tempos mais simples, e acontece que o The Vancity Lookout enviou seu próprio Tente este wordle: https://mywordle.strivemath.com/?word=odrfp&amp;utm_source=www.vancitylookout.com&amp;utm_medium=newsletter&amp;utm_campaign=new-mount-pleasant-coworking-space&amp;_bhlid=8544fbfa75d4d8f36b40c9a39742fd4ca6ed4a7e ▫▫🟩▫🟨▫ 🟩▫🟩▫🟨▫ 🟩▫🟩▫🟨▫ 🟩▫🟩▫🟨▫ 🟩▫🟩▫🟨▫ 🟩▫🟩▫🟨▫</p>]]></description>
-      <link>https://mastodon.social/@villasbc/117525006152719598</link>
-      <guid isPermaLink="true">https://mastodon.social/@villasbc/117525006152719598</guid>
-      <pubDate>Thu, 29 Oct 2026 15:54:38 GMT</pubDate>
     </item>
     <item>
       <title><![CDATA[Terminei de assistir]]></title>
