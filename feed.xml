@@ -4,9 +4,23 @@
         <description><![CDATA[The combined feed of my online stuff.]]></description>
         <link>https://victor.villas</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 12 Dec 2026 14:04:56 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 14:04:35 GMT</lastBuildDate>
         <atom:link href="https://victor.villas/feed.xml" rel="self" type="application/rss+xml"/>
         <copyright><![CDATA[Victor Villas © 2026]]></copyright>
+        <item>
+            <title><![CDATA[Comment]]></title>
+            <description><![CDATA[<p>My top media for 2026, which is missing tv shows and music because I haven’t maintained discipline in annotating them</p><p><img src="https://files.mastodon.social/media_attachments/files/117/782/379/087/385/260/original/967460362b8be516.jpeg" alt=""></p><p><img src="https://files.mastodon.social/media_attachments/files/117/782/379/181/544/802/original/0ac96c389b118c46.jpeg" alt=""></p>]]></description>
+            <link>https://mastodon.social/@villasbc/117782379230785677</link>
+            <guid isPermaLink="true">https://mastodon.social/@villasbc/117782379230785677</guid>
+            <pubDate>Mon, 14 Dec 2026 02:47:59 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Finished watching]]></title>
+            <description><![CDATA[<p><a href="https://neodb.social/~neodb~/movie/3heQ8pKcBH5qlPrCVP7yzW" rel="nofollow">Life, 7 out of 10</a>  <br>I’m no biologist so can’t say much about the realism regarding Calvin, but I do think the “risk” management plot is annoyingly amateurish. No way astronauts would be given permission to nourish a life form that is “all eyes, all brains, and all muscle” with containment being just that tiny glass box and rubber gloves; definitely not without a big red button that completely incinerates the room; definitely not with vents that connect with the rest of the ship; and most definitely they wouldn’t attach an outside-openable door into the spaceship they want to yeet into deep space after losing comms as it becomes clear it may contain a killer alien.</p><p>I like the ambiguity right before the final moments of the movie, it does consolidate it in the Horror genre a bit more. I think the movie has some good ideas that go beyond the basic tentacle-in-face mouth-penetrating alien trope, but overall the plot armour the alien gets is its biggest strength.<br></p>]]></description>
+            <link>https://neodb.social/@villasv/posts/655131147313424144/</link>
+            <guid isPermaLink="true">https://neodb.social/@villasv/posts/655131147313424144/</guid>
+            <pubDate>Mon, 14 Dec 2026 02:37:17 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Comment]]></title>
             <description><![CDATA[<p>I wasn’t able to break into the 1,000 km of ride range, more or less kept the same level as last year with around 850km. Adding up walks and runs gets me up there but counting walks is kind of unfair.</p><p><img src="https://files.mastodon.social/media_attachments/files/117/770/014/928/542/358/original/9ff5d0235a0b7f55.jpeg" alt=""></p>]]></description>
@@ -232,13 +246,6 @@
             <pubDate>Sat, 31 Oct 2026 16:35:51 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Comment]]></title>
-            <description><![CDATA[<p>Working as a senior <a href="https://mastodon.social/tags/software" class="mention hashtag" rel="tag">#<span>software</span></a> engineer or manager at <a href="https://mastodon.social/tags/AWS" class="mention hashtag" rel="tag">#<span>AWS</span></a> is famously a profession of writing the most boring and dry documents ever and attending meetings about these docs all day every day.</p><p>Imagine how much better that gets once AI is doing all the writing (100% illegible slop, 200% more pages) and “discussing the doc” means asking AI about it because not even the author understands what’s written.</p>]]></description>
-            <link>https://mastodon.social/@villasbc/117532852213536842</link>
-            <guid isPermaLink="true">https://mastodon.social/@villasbc/117532852213536842</guid>
-            <pubDate>Sat, 31 Oct 2026 01:09:59 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Finished watching]]></title>
             <description><![CDATA[<p><a href="https://neodb.social/~neodb~/movie/6rFLomKp9MIZkZGT8up9ff" rel="nofollow">You Can See Everything, 10 out of 10</a>  <br>If the documentary had stopped at just the first half, it would have already been a pretty good documentary. The whole second half is even wilder. Disgusting power dynamics, unhinged thought processes, filthy rich and out of touch hubris.<br></p>]]></description>
             <link>https://neodb.social/@villasv/posts/637595327466798120/</link>
@@ -279,13 +286,6 @@
             <link>https://neodb.social/@villasv/posts/614231574431099800/</link>
             <guid isPermaLink="true">https://neodb.social/@villasv/posts/614231574431099800/</guid>
             <pubDate>Sun, 23 Aug 2026 05:56:59 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Finished watching]]></title>
-            <description><![CDATA[<p><a href="https://neodb.social/~neodb~/movie/0p2zNbJGVlkmWckcdSLhRL" rel="nofollow">Project Hail Mary, 8 out of 10</a>  <br>A bit silly and the humor style is totally Ryan Goslig’s whole thing, but the story is great and the visuals have their wow moments.<br></p>]]></description>
-            <link>https://neodb.social/@villasv/posts/607475740165131904/</link>
-            <guid isPermaLink="true">https://neodb.social/@villasv/posts/607475740165131904/</guid>
-            <pubDate>Tue, 04 Aug 2026 14:31:42 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Updated Page]]></title>

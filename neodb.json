@@ -1755,6 +1755,31 @@
     "complete": [
       {
         "shelf_type": "complete",
+        "post_id": "655131147313424144",
+        "created_time": "2026-12-14T02:37:17.137Z",
+        "rating_grade": 7,
+        "comment_text": "I’m no biologist so can’t say much about the realism regarding Calvin, but I do think the “risk” management plot is annoyingly amateurish. No way astronauts would be given permission to nourish a life form that is “all eyes, all brains, and all muscle” with containment being just that tiny glass box and rubber gloves; definitely not without a big red button that completely incinerates the room; definitely not >!with vents that connect with the rest of the ship!<; and most definitely they wouldn’t >!attach an outside-openable door into the spaceship they want to yeet into deep space after losing comms!< as it becomes clear it may contain a killer alien.\n\nI like the ambiguity right before the final moments of the movie, it does consolidate it in the Horror genre a bit more. I think the movie has some good ideas that go beyond the basic tentacle-in-face mouth-penetrating alien trope, but overall the plot armour the alien gets is its biggest strength.",
+        "item": {
+          "id": "https://neodb.social/movie/3heQ8pKcBH5qlPrCVP7yzW",
+          "title": "Life",
+          "localized_title": [
+            {
+              "lang": "en",
+              "text": "Life"
+            },
+            {
+              "lang": "pt",
+              "text": "Vida Inteligente"
+            },
+            {
+              "lang": "pt",
+              "text": "Life"
+            }
+          ]
+        }
+      },
+      {
+        "shelf_type": "complete",
         "post_id": "652550391851625288",
         "created_time": "2026-12-06T23:42:17.101Z",
         "rating_grade": 4,

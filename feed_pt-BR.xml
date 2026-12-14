@@ -5,10 +5,17 @@
     <description><![CDATA[Feed combinado das minhas publicações online. Tradução automática — por favor, perdoem qualquer falha na tradução.]]></description>
     <link>https://victor.villas</link>
     <generator>translate-feed.py</generator>
-    <lastBuildDate>Sat, 12 Dec 2026 14:06:14 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 14:06:38 GMT</lastBuildDate>
     <copyright><![CDATA[Victor Villas © 2026]]></copyright>
     <language>pt-BR</language>
     <atom:link href="https://victor.villas/feed_pt-BR.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title><![CDATA[Terminei de assistir]]></title>
+      <description><![CDATA[<p><i>[tradução automática do inglês]</i></p><p><a href="https://neodb.social/~neodb~/movie/3heQ8pKcBH5qlPrCVP7yzW" rel="nofollow">Life, 7 out of 10</a><br>Não sou biólogo, então não posso falar muito sobre o realismo em relação ao Calvin, mas acho que a trama de gerenciamento de "riscos" é irritantemente amadora. De jeito nenhum os astronautas teriam permissão para nutrir uma forma de vida que é "todo olhos, todo cérebro e todo músculo" com uma contenção sendo apenas aquela caixinha de vidro e luvas de borracha; definitivamente não sem um botão vermelho que incinere completamente a sala; definitivamente não com dutos que se conectam com o resto da nave; e muito menos eles anexariam uma porta que pode ser aberta do lado de fora para a nave espacial que querem lançar para o espaço profundo depois de perder as comunicações quando fica claro que pode conter um alienígena assassino. Eu gosto da ambiguidade antes dos momentos finais do filme, isso o consolida um pouco mais no gênero de terror. Eu acho que o filme tem algumas boas ideias que vão além do básico alienígena que pega a face com as bocas-tentáculo, mas no geral a blindagem da trama do alienígena é sua maior força.</p>]]></description>
+      <link>https://neodb.social/@villasv/posts/655131147313424144/</link>
+      <guid isPermaLink="true">https://neodb.social/@villasv/posts/655131147313424144/</guid>
+      <pubDate>Mon, 14 Dec 2026 02:37:17 GMT</pubDate>
+    </item>
     <item>
       <title><![CDATA[Comentário]]></title>
       <description><![CDATA[<p><i>[tradução automática do inglês]</i></p><p>Não consegui ultrapassar os 1000 km de autonomia, mais ou menos manteve o mesmo nível do ano passado com cerca de 850 km. Se contar as caminhadas e corridas, consigo chegar lá, mas contar as caminhadas é um bocado injusto.</p><img alt="" src="https://files.mastodon.social/media_attachments/files/117/770/014/928/542/358/original/9ff5d0235a0b7f55.jpeg"/>]]></description>
@@ -234,13 +241,6 @@
       <pubDate>Sat, 31 Oct 2026 16:35:51 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[Comentário]]></title>
-      <description><![CDATA[<p><i>[tradução automática do inglês]</i></p><p>Trabalhar como engenheiro sênior de software ou gerente na AWS é famoso por ser uma profissão de escrever os documentos mais chatos e secos de todos os tempos e participar de reuniões sobre esses documentos o dia todo. Imagine o quão melhor isso fica quando a IA está fazendo toda a escrita (100% ilegível e desleixado, 200% mais páginas) e "discutir o documento" significa perguntar à IA sobre isso porque nem mesmo o autor entende o que está escrito.</p>]]></description>
-      <link>https://mastodon.social/@villasbc/117532852213536842</link>
-      <guid isPermaLink="true">https://mastodon.social/@villasbc/117532852213536842</guid>
-      <pubDate>Sat, 31 Oct 2026 01:09:59 GMT</pubDate>
-    </item>
-    <item>
       <title><![CDATA[Terminei de assistir]]></title>
       <description><![CDATA[<p><i>[tradução automática do inglês]</i></p><p><a href="https://neodb.social/~neodb~/movie/6rFLomKp9MIZkZGT8up9ff" rel="nofollow">You Can See Everything, 10 out of 10</a><br>Se o documentário tivesse parado na primeira metade, já teria sido um documentário muito bom. A segunda metade é ainda mais selvagem. Dinâmicas de poder repugnantes, processos de pensamento desequilibrados, arrogância de pessoas imensamente ricas e fora de contato com a realidade.</p>]]></description>
       <link>https://neodb.social/@villasv/posts/637595327466798120/</link>
@@ -281,13 +281,6 @@
       <link>https://neodb.social/@villasv/posts/614231574431099800/</link>
       <guid isPermaLink="true">https://neodb.social/@villasv/posts/614231574431099800/</guid>
       <pubDate>Sun, 23 Aug 2026 05:56:59 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Terminei de assistir]]></title>
-      <description><![CDATA[<p><i>[tradução automática do inglês]</i></p><p><a href="https://neodb.social/~neodb~/movie/0p2zNbJGVlkmWckcdSLhRL" rel="nofollow">Project Hail Mary, 8 out of 10</a><br>Um pouco bobo e o estilo de humor é totalmente Ryan Goslig, mas a história é ótima e os visuais têm seus momentos impressionantes.</p>]]></description>
-      <link>https://neodb.social/@villasv/posts/607475740165131904/</link>
-      <guid isPermaLink="true">https://neodb.social/@villasv/posts/607475740165131904/</guid>
-      <pubDate>Tue, 04 Aug 2026 14:31:42 GMT</pubDate>
     </item>
     <item>
       <title><![CDATA[Atualização de Página]]></title>
