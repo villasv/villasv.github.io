@@ -5,10 +5,17 @@
     <description><![CDATA[Combined feed of my online posts. Machine translated — please forgive any translation errors.]]></description>
     <link>https://victor.villas</link>
     <generator>translate-feed.py</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 09:06:16 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:06:15 GMT</lastBuildDate>
     <copyright><![CDATA[Victor Villas © 2026]]></copyright>
     <language>en-CA</language>
     <atom:link href="https://victor.villas/feed_en-CA.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title><![CDATA[Comment]]></title>
+      <description><![CDATA[<p>RE: https:// bsky.brid.gy/r/https://bsky.ap p/profile/did:plc:hky6exs52w22475cwjtvk25r/post/3n4nuuelm5s2y So the City of Vancouver is ready to let you all know that violent protests are an effective way to get the city to stop doing things. Folks, let’s remember this the next time we need to protest a bike lane removal. We need to show up in cars instead of bicycles.</p>]]></description>
+      <link>https://mastodon.social/@villasbc/117787003404501943</link>
+      <guid isPermaLink="true">https://mastodon.social/@villasbc/117787003404501943</guid>
+      <pubDate>Mon, 14 Dec 2026 22:23:59 GMT</pubDate>
+    </item>
     <item>
       <title><![CDATA[Comment]]></title>
       <description><![CDATA[<p>My top media for 2026, which is missing tv shows and music because I haven’t maintained discipline in annotating them</p><img alt="" src="https://files.mastodon.social/media_attachments/files/117/782/379/087/385/260/original/967460362b8be516.jpeg"/><img alt="" src="https://files.mastodon.social/media_attachments/files/117/782/379/181/544/802/original/0ac96c389b118c46.jpeg"/>]]></description>
