@@ -524,23 +524,6 @@
       },
       {
         "shelf_type": "progress",
-        "post_id": "568406550152571808",
-        "created_time": "2026-04-18T19:04:41.951Z",
-        "rating_grade": null,
-        "comment_text": "Another one randomly chosen among the VPL audiobooks for home interior design and decoration",
-        "item": {
-          "id": "https://neodb.social/book/2C3xJXL4MCkl8gzecRwIKi",
-          "title": "Find Yourself at Home: A Conscious Approach to Shaping Your Space and Your Life",
-          "localized_title": [
-            {
-              "lang": "en",
-              "text": "Find Yourself at Home: A Conscious Approach to Shaping Your Space and Your Life"
-            }
-          ]
-        }
-      },
-      {
-        "shelf_type": "progress",
         "post_id": "447792744563534400",
         "created_time": "2025-05-20T23:08:29.830Z",
         "rating_grade": null,
@@ -1339,6 +1322,23 @@
       }
     ],
     "dropped": [
+      {
+        "shelf_type": "dropped",
+        "post_id": "655775018447365728",
+        "created_time": "2026-12-15T21:15:47.273Z",
+        "rating_grade": 2,
+        "comment_text": "Got this book looking for interior design and decoration expertise but got advice on which salt to use for a ritualistic bath, which precedes a “vibe” cleansing ritual to shake up the energy of the home, reading blessings as you go. Not my jam, but I can imagine it would work very well with a different audience.",
+        "item": {
+          "id": "https://neodb.social/book/2C3xJXL4MCkl8gzecRwIKi",
+          "title": "Find Yourself at Home: A Conscious Approach to Shaping Your Space and Your Life",
+          "localized_title": [
+            {
+              "lang": "en",
+              "text": "Find Yourself at Home: A Conscious Approach to Shaping Your Space and Your Life"
+            }
+          ]
+        }
+      },
       {
         "shelf_type": "dropped",
         "post_id": "525814872679055184",
