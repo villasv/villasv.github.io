@@ -5,10 +5,17 @@
     <description><![CDATA[Feed combinado das minhas publicações online. Tradução automática — por favor, perdoem qualquer falha na tradução.]]></description>
     <link>https://victor.villas</link>
     <generator>translate-feed.py</generator>
-    <lastBuildDate>Thu, 17 Dec 2026 09:07:06 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 23:06:26 GMT</lastBuildDate>
     <copyright><![CDATA[Victor Villas © 2026]]></copyright>
     <language>pt-BR</language>
     <atom:link href="https://victor.villas/feed_pt-BR.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title><![CDATA[Comentário]]></title>
+      <description><![CDATA[<p><i>[tradução automática do inglês]</i></p><p>Ups, parece que @j_mcelroy não vinculou sua conta do Bluesky. Dias estranhos na internet, talvez seja mais fácil ver meu jornalista favorito de assuntos municipais pessoalmente do que interagir nas redes sociais</p>]]></description>
+      <link>https://mastodon.social/@villasbc/117793054288184740</link>
+      <guid isPermaLink="true">https://mastodon.social/@villasbc/117793054288184740</guid>
+      <pubDate>Wed, 16 Dec 2026 00:02:48 GMT</pubDate>
+    </item>
     <item>
       <title><![CDATA[Comentário]]></title>
       <description><![CDATA[<p><i>[tradução automática do inglês]</i></p><p>Eu pensei que os streams anteriores do CBC Vancouver News não estavam no CBC Gem porque o aplicativo era muito recente ou algo assim, mas na verdade é uma decisão explícita... "Como faço para assistir meus noticiários locais? Os vídeos sob demanda de transmissões anteriores não estão mais disponíveis nas plataformas da CBC. Os episódios anteriores podem ser encontrados para noticiários produzidos nas seguintes regiões da CBC no YouTube apenas." https://cbchelp.cbc.ca/hc/en-ca/articles/27740714839069-How-do-I-stream-my-local-supper-hour-newscasts Queria poder ver mais do @jmcelroy.bsky.social@bsky.brid.gy sem ter que ver anúncios do YouTube...</p>]]></description>
