@@ -5,10 +5,17 @@
     <description><![CDATA[Combined feed of my online posts. Machine translated — please forgive any translation errors.]]></description>
     <link>https://victor.villas</link>
     <generator>translate-feed.py</generator>
-    <lastBuildDate>Thu, 17 Dec 2026 23:06:26 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 09:06:02 GMT</lastBuildDate>
     <copyright><![CDATA[Victor Villas © 2026]]></copyright>
     <language>en-CA</language>
     <atom:link href="https://victor.villas/feed_en-CA.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title><![CDATA[Comment]]></title>
+      <description><![CDATA[<p>Thomas Müller was one of the perpetrators of the 7x1 war crime but today he helped cook a palate cleanser with the Whitecaps. I’m still a hater of the North American oligopolistic sports leagues, even if the MLS is less worse than the NHL. The fact that a team can threaten to leave the city is just insane to me.</p>]]></description>
+      <link>https://mastodon.social/@villasbc/117811174995794905</link>
+      <guid isPermaLink="true">https://mastodon.social/@villasbc/117811174995794905</guid>
+      <pubDate>Sat, 19 Dec 2026 04:51:08 GMT</pubDate>
+    </item>
     <item>
       <title><![CDATA[Comment]]></title>
       <description><![CDATA[<p>Oops looks like @ j_mcelroy didn't bridge his Bluesky account Weird Internet days, might be easier to see my favourite municipal affairs journalist in person than to interact on social media</p>]]></description>
@@ -211,13 +218,6 @@
       <link>https://neodb.social/@villasv/posts/645753951255773616/</link>
       <guid isPermaLink="true">https://neodb.social/@villasv/posts/645753951255773616/</guid>
       <pubDate>Thu, 12 Nov 2026 06:12:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Comment]]></title>
-      <description><![CDATA[<p>Anyone got recommendations for Remembrance Day media? Relevant documentaries, books, etc</p>]]></description>
-      <link>https://mastodon.social/@villasbc/117598723938329117</link>
-      <guid isPermaLink="true">https://mastodon.social/@villasbc/117598723938329117</guid>
-      <pubDate>Wed, 11 Nov 2026 16:22:02 GMT</pubDate>
     </item>
     <item>
       <title><![CDATA[Finished watching]]></title>

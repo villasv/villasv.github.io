@@ -4,9 +4,16 @@
         <description><![CDATA[The combined feed of my online stuff.]]></description>
         <link>https://victor.villas</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 17 Dec 2026 23:04:46 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 09:04:42 GMT</lastBuildDate>
         <atom:link href="https://victor.villas/feed.xml" rel="self" type="application/rss+xml"/>
         <copyright><![CDATA[Victor Villas © 2026]]></copyright>
+        <item>
+            <title><![CDATA[Comment]]></title>
+            <description><![CDATA[<p>Thomas Müller was one of the perpetrators of the 7x1 war crime but today he helped cook a palate cleanser with the Whitecaps.</p><p>I’m still a hater of the North American oligopolistic sports leagues, even if the MLS is less worse than the NHL. The fact that a team can threaten to leave the city is just insane to me.</p>]]></description>
+            <link>https://mastodon.social/@villasbc/117811174995794905</link>
+            <guid isPermaLink="true">https://mastodon.social/@villasbc/117811174995794905</guid>
+            <pubDate>Sat, 19 Dec 2026 04:51:08 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Comment]]></title>
             <description><![CDATA[<p>Oops looks like <span class="h-card" translate="no"><a href="https://mstdn.ca/@j_mcelroy" class="u-url mention">@<span>j_mcelroy</span></a></span> didn&#39;t bridge his Bluesky account</p><p>Weird Internet days, might be easier to see my favourite municipal affairs journalist in person than to interact on social media</p>]]></description>
@@ -209,13 +216,6 @@
             <link>https://neodb.social/@villasv/posts/645753951255773616/</link>
             <guid isPermaLink="true">https://neodb.social/@villasv/posts/645753951255773616/</guid>
             <pubDate>Thu, 12 Nov 2026 06:12:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Comment]]></title>
-            <description><![CDATA[<p>Anyone got recommendations for Remembrance Day media? Relevant documentaries, books, etc</p>]]></description>
-            <link>https://mastodon.social/@villasbc/117598723938329117</link>
-            <guid isPermaLink="true">https://mastodon.social/@villasbc/117598723938329117</guid>
-            <pubDate>Wed, 11 Nov 2026 16:22:02 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Finished watching]]></title>
