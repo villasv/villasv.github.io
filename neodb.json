@@ -1808,6 +1808,35 @@
       },
       {
         "shelf_type": "complete",
+        "post_id": "658047131638049048",
+        "created_time": "2026-12-13T05:00:00Z",
+        "rating_grade": 6,
+        "comment_text": "Pretty alright movie for an idea not so novel. The premise of an average Joe getting their hands on a mod that transforms a robot on a killing machine and that’s somehow not reflected in the worldbuilding is a bit absurd. Same for the technician explaining to a guy he knows to be responsible for killing a bunch of people that actually he has all the video evidence ready to roll… I was also not expecting a major plot point to be the power of love over programming.",
+        "item": {
+          "id": "https://neodb.social/movie/0yXIGEYoor5M5rXgrdlZJY",
+          "title": "Companion",
+          "localized_title": [
+            {
+              "lang": "en",
+              "text": "Companion"
+            },
+            {
+              "lang": "pt",
+              "text": "Companion"
+            },
+            {
+              "lang": "pt",
+              "text": "Acompanhante Perfeita"
+            },
+            {
+              "lang": "pt-br",
+              "text": "Acompanhante Perfeita"
+            }
+          ]
+        }
+      },
+      {
+        "shelf_type": "complete",
         "post_id": "652550391851625288",
         "created_time": "2026-12-06T23:42:17.101Z",
         "rating_grade": 4,
@@ -2006,6 +2035,27 @@
             {
               "lang": "pt-br",
               "text": "Tudo Pode Ser Visto"
+            }
+          ]
+        }
+      },
+      {
+        "shelf_type": "complete",
+        "post_id": "633396167511041008",
+        "created_time": "2026-10-15T03:10:14.267Z",
+        "rating_grade": 8,
+        "comment_text": "Very interesting doc not only because of its subject, but because there’s a meta aspect about the effects of the media and sensationalism around these achievements. Congratulations to the Nepalese team for the first, but I can’t help but feel sorry for the guy that just wanted to try the thing.",
+        "item": {
+          "id": "https://neodb.social/movie/4sQljwf5VdVXUDhSflPz2U",
+          "title": "The Last First: Winter K2",
+          "localized_title": [
+            {
+              "lang": "en",
+              "text": "The Last First: Winter K2"
+            },
+            {
+              "lang": "pt",
+              "text": "O Último Desafio: Expedição ao K2"
             }
           ]
         }
