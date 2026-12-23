@@ -5,10 +5,17 @@
     <description><![CDATA[Combined feed of my online posts. Machine translated — please forgive any translation errors.]]></description>
     <link>https://victor.villas</link>
     <generator>translate-feed.py</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 14:07:04 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 09:05:35 GMT</lastBuildDate>
     <copyright><![CDATA[Victor Villas © 2026]]></copyright>
     <language>en-CA</language>
     <atom:link href="https://victor.villas/feed_en-CA.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title><![CDATA[Comment]]></title>
+      <description><![CDATA[<p>Watching CBC Vancouver News to learn of the cybersecurity incident that took down Esso gift cards during the Christmas shopping season—major crisis! Honestly the most shocking bit is that people gift each other gas cash for Christmas. Dear Buddha how am I supposed to stave off contempt for these people 😩 Rooting for the hackers on this one</p>]]></description>
+      <link>https://mastodon.social/@villasbc/117830817492333344</link>
+      <guid isPermaLink="true">https://mastodon.social/@villasbc/117830817492333344</guid>
+      <pubDate>Tue, 22 Dec 2026 16:06:29 GMT</pubDate>
+    </item>
     <item>
       <title><![CDATA[Comment]]></title>
       <description><![CDATA[<p>Thomas Müller was one of the perpetrators of the 7x1 war crime but today he helped cook a palate cleanser with the Whitecaps. I’m still a hater of the North American oligopolistic sports leagues, even if the MLS is less worse than the NHL. The fact that a team can threaten to leave the city is just insane to me.</p>]]></description>
@@ -211,13 +218,6 @@
       <link>https://neodb.social/@villasv/posts/644980932302135376/</link>
       <guid isPermaLink="true">https://neodb.social/@villasv/posts/644980932302135376/</guid>
       <pubDate>Mon, 16 Nov 2026 02:23:57 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Comment]]></title>
-      <description><![CDATA[<p>I’m curious to see how the blameless postmortem culture will fare when it turns out it really is hard to find a human to hold accountable. Or rather, the accountable human is clear but a few pay grades above those where the buck would have normally stopped in the past</p>]]></description>
-      <link>https://mastodon.social/@villasbc/117610878146296648</link>
-      <guid isPermaLink="true">https://mastodon.social/@villasbc/117610878146296648</guid>
-      <pubDate>Fri, 13 Nov 2026 19:53:01 GMT</pubDate>
     </item>
     <item>
       <title><![CDATA[Finished watching]]></title>
