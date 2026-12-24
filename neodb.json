@@ -1546,31 +1546,6 @@
       },
       {
         "shelf_type": "wishlist",
-        "post_id": "419072470411497960",
-        "created_time": "2025-03-02T17:04:22.888Z",
-        "rating_grade": null,
-        "comment_text": "2025 Oscar nominee",
-        "item": {
-          "id": "https://neodb.social/movie/7innbP2dnvnVLUrcg5Xeyk",
-          "title": "Nosferatu",
-          "localized_title": [
-            {
-              "lang": "pt",
-              "text": "Nosferatu"
-            },
-            {
-              "lang": "en",
-              "text": "Nosferatu"
-            },
-            {
-              "lang": "pt-br",
-              "text": "Nosferatu"
-            }
-          ]
-        }
-      },
-      {
-        "shelf_type": "wishlist",
         "post_id": "419072270461976088",
         "created_time": "2025-03-02T17:03:35.216Z",
         "rating_grade": null,
@@ -1831,6 +1806,31 @@
             {
               "lang": "pt-br",
               "text": "Acompanhante Perfeita"
+            }
+          ]
+        }
+      },
+      {
+        "shelf_type": "complete",
+        "post_id": "654804674151389160",
+        "created_time": "2026-12-13T05:00:00Z",
+        "rating_grade": 8,
+        "comment_text": "Great acting and overall expertly executed adaptation. It combines modern techniques and the visuals of older movies, and a bit of an \"over-acting\" from Willem Dafoe and some of his peers that reminds me of theatre pieces—where actors appears to talk to the universe/audience more than themselves. I'm not very used to this style of dramaturgy but I can appreciate what they were going for. I think the movie could have done a better job explaining the exploit of Nosferatu's single-mindedness; I understand they tried to let it a bit open, without making it _too_ expositional but I think it would have helped tie the end of the movie better.\n\nI think one of the most interesting things of the story is to try to understand what was the rationale behind Orlok's pursuit. >!Presumably, Orlok was the one to release the book towards Ellen's city so somebody would be tempted by it and help lure Thomas; surely if not that, Orlok as being Nosferatu would know of the passage about laying with a maiden until the cock's crow being the method to undo the curse of Nosferatu. And yet, so he goes. Did he truly not know? Did he interpret it differently? Or he did know it and exactly what it meant, but assumed he'd not be entranced until dawn because he was confident to be in control, and was ultimately victim of his unquenchable thirst finally meeting the ultimate ecstasy elixir?!<\n\nThis old-school vampire stuff is just great material for this style of horror-thriller, and despite the time piece aesthetics, human desire and the struggle on the realm of hungry ghosts is a timeless topic.",
+        "item": {
+          "id": "https://neodb.social/movie/7innbP2dnvnVLUrcg5Xeyk",
+          "title": "Nosferatu",
+          "localized_title": [
+            {
+              "lang": "pt",
+              "text": "Nosferatu"
+            },
+            {
+              "lang": "en",
+              "text": "Nosferatu"
+            },
+            {
+              "lang": "pt-br",
+              "text": "Nosferatu"
             }
           ]
         }

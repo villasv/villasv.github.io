@@ -4,9 +4,16 @@
         <description><![CDATA[The combined feed of my online stuff.]]></description>
         <link>https://victor.villas</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 23 Dec 2026 09:04:19 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 09:04:25 GMT</lastBuildDate>
         <atom:link href="https://victor.villas/feed.xml" rel="self" type="application/rss+xml"/>
         <copyright><![CDATA[Victor Villas © 2026]]></copyright>
+        <item>
+            <title><![CDATA[Comment]]></title>
+            <description><![CDATA[<p>A guy will invite you to their bbq (hamburgers) with an address like ‘house number 65 thousand on street 283, transit desert village’ and say it to your face that they could never live in a “soulless tower” in the heart of the city.</p>]]></description>
+            <link>https://mastodon.social/@villasbc/117839480467967632</link>
+            <guid isPermaLink="true">https://mastodon.social/@villasbc/117839480467967632</guid>
+            <pubDate>Thu, 24 Dec 2026 04:49:35 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Comment]]></title>
             <description><![CDATA[<p>Watching CBC Vancouver News to learn of the cybersecurity incident that took down Esso gift cards during the Christmas shopping season—major crisis!</p><p>Honestly the most shocking bit is that people gift each other gas cash for Christmas. Dear Buddha how am I supposed to stave off contempt for these people 😩</p><p>Rooting for the hackers on this one</p>]]></description>
@@ -62,6 +69,13 @@
             <link>https://neodb.social/@villasv/posts/655131147313424144/</link>
             <guid isPermaLink="true">https://neodb.social/@villasv/posts/655131147313424144/</guid>
             <pubDate>Mon, 14 Dec 2026 02:37:17 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Finished watching]]></title>
+            <description><![CDATA[<p><a href="https://neodb.social/~neodb~/movie/7innbP2dnvnVLUrcg5Xeyk" rel="nofollow">Nosferatu, 8 out of 10</a>  <br>Great acting and overall expertly executed adaptation. It combines modern techniques and the visuals of older movies, and a bit of an &quot;over-acting&quot; from Willem Dafoe and some of his peers that reminds me of theatre pieces—where actors appears to talk to the universe/audience more than themselves. I&#x27;m not very used to this style of dramaturgy but I can appreciate what they were going for. I think the movie could have done a better job explaining the exploit of Nosferatu&#x27;s single-mindedness; I understand they tried to let it a bit open, without making it _too_ expositional but I think it would have helped tie the end of the movie better.</p><p>I think one of the most interesting things of the story is to try to understand what was the rationale behind Orlok&#x27;s pursuit. Presumably, Orlok was the one to release the book towards Ellen&#x27;s city so somebody would be tempted by it and help lure Thomas; surely if not that, Orlok as being Nosferatu would know of the passage about laying with a maiden until the cock&#x27;s crow being the method to undo the curse of Nosferatu. And yet, so he goes. Did he truly not know? Did he interpret it differently? Or he did know it and exactly what it meant, but assumed he&#x27;d not be entranced until dawn because he was confident to be in control, and was ultimately victim of his unquenchable thirst finally meeting the ultimate ecstasy elixir?</p><p>This old-school vampire stuff is just great material for this style of horror-thriller, and despite the time piece aesthetics, human desire and the struggle on the realm of hungry ghosts is a timeless topic.<br></p>]]></description>
+            <link>https://neodb.social/@villasv/posts/654804674151389160/</link>
+            <guid isPermaLink="true">https://neodb.social/@villasv/posts/654804674151389160/</guid>
+            <pubDate>Sun, 13 Dec 2026 05:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Finished watching]]></title>
@@ -204,13 +218,6 @@
             <pubDate>Mon, 23 Nov 2026 04:02:03 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Comment]]></title>
-            <description><![CDATA[<p class="quote-inline">RE: <a href="https://fed.brid.gy/r/https://bsky.app/profile/did:plc:hsqwcidfez66lwm3gxhfv5in/post/3n2kk5slnd52s" target="_blank" rel="nofollow noopener" translate="no"><span class="invisible">https://</span><span class="ellipsis">fed.brid.gy/r/https://bsky.app</span><span class="invisible">/profile/did:plc:hsqwcidfez66lwm3gxhfv5in/post/3n2kk5slnd52s</span></a></p><p>Just another way in which cagers are taken for suckers, this one slightly more on the nose than others</p>]]></description>
-            <link>https://mastodon.social/@villasbc/117635704733686496</link>
-            <guid isPermaLink="true">https://mastodon.social/@villasbc/117635704733686496</guid>
-            <pubDate>Wed, 18 Nov 2026 05:06:44 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Wants to read]]></title>
             <description><![CDATA[<p><a href="https://neodb.social/~neodb~/book/1AZgnnISH4pHud4SoXAZ3j" rel="nofollow">How Buildings Learn: What Happens After They&#x27;re Built</a> </p><p></p>]]></description>
             <link>https://neodb.social/@villasv/posts/644980932302135376/</link>
@@ -279,13 +286,6 @@
             <link>https://neodb.social/@villasv/posts/623814097113606144/</link>
             <guid isPermaLink="true">https://neodb.social/@villasv/posts/623814097113606144/</guid>
             <pubDate>Fri, 18 Sep 2026 16:34:30 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Finished watching]]></title>
-            <description><![CDATA[<p><a href="https://neodb.social/~neodb~/movie/67GTH9VutAgGJ4HFzrapxG" rel="nofollow">Shifting Baselines, 8 out of 10</a>  <br>The concept of the doc is super neat, I really enjoyed and I think it’s a memorable one, might even re watch one day; and it’s probably the intention but it’s just so uncomfortable watching people glazing this company from the notorious villain of this epoch<br></p>]]></description>
-            <link>https://neodb.social/@villasv/posts/621436909260967432/</link>
-            <guid isPermaLink="true">https://neodb.social/@villasv/posts/621436909260967432/</guid>
-            <pubDate>Sat, 12 Sep 2026 03:08:24 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Updated Page]]></title>
