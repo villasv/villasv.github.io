@@ -4,9 +4,16 @@
         <description><![CDATA[The combined feed of my online stuff.]]></description>
         <link>https://victor.villas</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 25 Dec 2026 14:04:24 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 23:04:10 GMT</lastBuildDate>
         <atom:link href="https://victor.villas/feed.xml" rel="self" type="application/rss+xml"/>
         <copyright><![CDATA[Victor Villas © 2026]]></copyright>
+        <item>
+            <title><![CDATA[Wants to watch]]></title>
+            <description><![CDATA[<p><a href="https://neodb.social/~neodb~/movie/5IcZOlhMPmChgLlfXIaEQw" rel="nofollow">Greyhound</a> </p><p></p>]]></description>
+            <link>https://neodb.social/@villasv/posts/659710764246361120/</link>
+            <guid isPermaLink="true">https://neodb.social/@villasv/posts/659710764246361120/</guid>
+            <pubDate>Sat, 26 Dec 2026 17:55:02 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Comment]]></title>
             <description><![CDATA[<p>A guy will invite you to their bbq (hamburgers) with an address like ‘house number 65 thousand on street 283, transit desert village’ and say it to your face that they could never live in a “soulless tower” in the heart of the city.</p>]]></description>
@@ -279,13 +286,6 @@
             <link>https://neodb.social/@villasv/posts/633396167511041008/</link>
             <guid isPermaLink="true">https://neodb.social/@villasv/posts/633396167511041008/</guid>
             <pubDate>Thu, 15 Oct 2026 03:10:14 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Finished reading]]></title>
-            <description><![CDATA[<p><a href="https://neodb.social/~neodb~/book/779cpDIOZl8aUkZr1ZB7sv" rel="nofollow">November, November: Poems</a> <br>Some parts resonated a lot, some not so much; and that&#x27;s about how I expect a good poem collection to be like, right around the edge of what feels comfortable versus what&#x27;s there to expand.  The passages dancing around finding peace with loss, but still reserving some anger… powerful stuff.<br></p>]]></description>
-            <link>https://neodb.social/@villasv/posts/623814097113606144/</link>
-            <guid isPermaLink="true">https://neodb.social/@villasv/posts/623814097113606144/</guid>
-            <pubDate>Fri, 18 Sep 2026 16:34:30 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Updated Page]]></title>
