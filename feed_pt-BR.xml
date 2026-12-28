@@ -5,10 +5,17 @@
     <description><![CDATA[Feed combinado das minhas publicações online. Tradução automática — por favor, perdoem qualquer falha na tradução.]]></description>
     <link>https://victor.villas</link>
     <generator>translate-feed.py</generator>
-    <lastBuildDate>Mon, 28 Dec 2026 09:05:28 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 23:05:49 GMT</lastBuildDate>
     <copyright><![CDATA[Victor Villas © 2026]]></copyright>
     <language>pt-BR</language>
     <atom:link href="https://victor.villas/feed_pt-BR.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title><![CDATA[Comentário]]></title>
+      <description><![CDATA[<p><i>[tradução automática do inglês]</i></p><p>Eu lamento pelos meus vizinhos cubanos que viveram e continuam a viver no inferno por causa dos fanáticos americanos. Este mundo está doente e me dá nojo que os povos latino-americanos tenham celebrado o sequestro de Maduro e estejam agora celebrando um ataque não provocado a Cuba. Fanáticos pelo destino manifesto estão em toda parte. Em quase todas as famílias, quase todas as ruas, quase todas as instituições. Saiba quem são eles e resgate-os dessa loucura.</p>]]></description>
+      <link>https://mastodon.social/@villasbc/117864893436449938</link>
+      <guid isPermaLink="true">https://mastodon.social/@villasbc/117864893436449938</guid>
+      <pubDate>Mon, 28 Dec 2026 16:32:26 GMT</pubDate>
+    </item>
     <item>
       <title><![CDATA[Quero ler]]></title>
       <description><![CDATA[<p><a href="https://neodb.social/~neodb~/book/3QtphYn33cwHLvcNscfJVP" rel="nofollow">Theo of Golden</a></p>]]></description>
@@ -211,13 +218,6 @@
       <link>https://mastodon.social/@villasbc/117684364728811528</link>
       <guid isPermaLink="true">https://mastodon.social/@villasbc/117684364728811528</guid>
       <pubDate>Thu, 26 Nov 2026 19:21:37 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Comentário]]></title>
-      <description><![CDATA[<p><i>[tradução automática do inglês]</i></p><p>Os contra vão contra, então não é surpresa o material sobre SOGI, mas a tristeza é inevitável. Nota: é cansativo ver as pessoas do # bcpoli desculparem os eleitores e colocarem toda a culpa em Eby porque ele "não explicou adequadamente por que precisávamos de uma eleição". Amigo, o problema é que isso precisa de explicação em primeiro lugar, e 200 mil pessoas acharam que estava tudo bem ficar de fora. Votem verde pelo menos, se o objetivo é ensinar uma lição ao NDP. Não votar contra isso é endossá-lo.</p>]]></description>
-      <link>https://mastodon.social/@villasbc/117684343715859444</link>
-      <guid isPermaLink="true">https://mastodon.social/@villasbc/117684343715859444</guid>
-      <pubDate>Thu, 26 Nov 2026 19:16:16 GMT</pubDate>
     </item>
     <item>
       <title><![CDATA[Terminei de assistir]]></title>
